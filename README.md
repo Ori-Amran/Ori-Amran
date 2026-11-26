@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Ori Amram!
+# 👋 Hi, I'm Ori Amran!
 
 ### IT Professional | Technology Enthusiast | Live Streaming & Broadcast Production | Automation | AI
 
